@@ -140,6 +140,16 @@ entries:
     version: 0.1.0
   backup-storage:
   - apiVersion: v2
+    appVersion: 2.14.0
+    created: "2026-12-04T19:01:19.509888451Z"
+    description: A Helm chart for Kubernetes
+    digest: 34feb910411b8541b7ac0f1c3f342fc2c785dd6cd5616ade4bf9cbf714b86a9d
+    name: backup-storage
+    type: application
+    urls:
+    - https://github.com/bcgov/helm-charts/releases/download/backup-storage-0.1.19/backup-storage-0.1.19.tgz
+    version: 0.1.19
+  - apiVersion: v2
     appVersion: 1.18.0
     created: "2025-08-15T19:34:28.761669826Z"
     description: A Helm chart for Kubernetes
@@ -2270,4 +2280,4 @@ entries:
     urls:
     - https://github.com/bcgov/helm-charts/releases/download/vdi-virtual-display-0.0.1/vdi-virtual-display-0.0.1.tgz
     version: 0.0.1
-generated: "2026-11-09T21:40:11.004604585Z"
+generated: "2026-12-04T19:01:19.510605519Z"
